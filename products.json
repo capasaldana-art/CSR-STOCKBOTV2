@@ -1,0 +1,47 @@
+[
+  {
+    "ref": "P800",
+    "name": "Poche",
+    "type": "consommable",
+    "mode": "debit",
+    "unit": "poche",
+    "entryQty": 50,
+    "stock": 32
+  },
+  {
+    "ref": "06304",
+    "name": "Poche consommable 06304",
+    "type": "consommable",
+    "mode": "debit",
+    "unit": "piece",
+    "entryQty": 50,
+    "stock": 80
+  },
+  {
+    "ref": "UNIVPS200-190",
+    "name": "Poches UNIVPS200-190",
+    "type": "consommable",
+    "mode": "entree",
+    "unit": "poches",
+    "entryQty": 50,
+    "stock": 0
+  },
+  {
+    "ref": "CERAMIQUE800",
+    "name": "Disques ceramique 800",
+    "type": "consommable",
+    "mode": "entree",
+    "unit": "disques",
+    "entryQty": 100,
+    "stock": 0
+  },
+  {
+    "ref": "120DS691",
+    "name": "Peinture 120DS691",
+    "type": "produit",
+    "mode": "inventaire",
+    "unit": "g",
+    "entryQty": 0,
+    "stock": 0
+  }
+]
